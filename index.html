@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clash Royale - Arena Verde Musgo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🏰 Clash Royale</div>
+            <div class="nav-links">
+                <a href="#sobre">Sobre</a>
+                <a href="#arenas">Arenas</a>
+                <a href="#cartas">Cartas</a>
+                <a href="#interativo">Interativo</a>
+            </div>
+            <div class="mobile-menu" id="mobileMenu">☰</div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Bem-vindo à Arena Verde Musgo!</h1>
+            <p>Domine o campo de batalha com estratégias épicas e tropas lendárias. Cada duelo é uma nova oportunidade para provar seu valor.</p>
+            <button class="btn" id="startBattleBtn">Iniciar Batalha</button>
+        </div>
+    </section>
+
+    <section id="sobre" class="section">
+        <h2>Sobre o Jogo</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>🎯 Estratégia em Tempo Real</h3>
+                <p>Clash Royale combina elementos de jogos de cartas colecionáveis com batalhas em tempo real contra jogadores do mundo inteiro.</p>
+            </div>
+            <div class="card">
+                <h3>🏆 Competitivo</h3>
+                <p>Suba nas ligas, desbloqueie novas cartas e prove que você é o melhor estrategista do reino.</p>
+            </div>
+            <div class="card">
+                <h3>👥 Multijogador</h3>
+                <p>Junte-se a um clã, compartilhe cartas e participe de batalhas emocionantes com amigos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="arenas" class="section">
+        <h2>Arenas do Jogo</h2>
+        <div class="cards">
+            <div class="arena">
+                <h3>🏟️ Arena de Treinamento</h3>
+                <p>Nível 1 - Onde toda lenda começa sua jornada</p>
+            </div>
+            <div class="arena">
+                <h3>🌲 Arena do Pico do Golem</h3>
+                <p>Nível 4 - Domine as tropas terrestres mais poderosas</p>
+            </div>
+            <div class="arena">
+                <h3>⚡ Arena da Tempestade Elétrica</h3>
+                <p>Nível 7 - A eletricidade domina o campo de batalha</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="interativo" class="section">
+        <div class="interactive-section">
+            <h2>Simulador de Elixir</h2>
+            <p>Gerencie seu elixir como um verdadeiro estrategista!</p>
+            <div class="counter" id="elixirCounter">10</div>
+            <div class="troop-selector">
+                <div class="troop" data-cost="2">Goblins (2)</div>
+                <div class="troop" data-cost="3">Gigante (3)</div>
+                <div class="troop" data-cost="4">Bruxa (4)</div>
+                <div class="troop" data-cost="6">P.E.K.K.A (6)</div>
+            </div>
+            <button class="btn" id="resetElixirBtn">Recarregar Elixir</button>
+        </div>
+    </section>
+
+    <section id="cartas" class="section">
+        <h2>Cartas Populares</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>⚔️ Cavaleiro</h3>
+                <p>Um guerreiro versátil e equilibrado, perfeito para defesa e ataque.</p>
+            </div>
+            <div class="card">
+                <h3>🏹 Princesa</h3>
+                <p>Ataca à distância com flechas de fogo que causam dano em área.</p>
+            </div>
+            <div class="card">
+                <h3>🔥 Mago</h3>
+                <p>Lança bolas de fogo que causam dano em área considerável.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Clash Royale Fan Page - Desenvolvido por um fã</p>
+        <p class="footer-note">Este é um projeto demonstrativo e não possui afiliação oficial com a Supercell.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
